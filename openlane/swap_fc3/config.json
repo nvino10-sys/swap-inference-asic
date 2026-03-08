@@ -1,0 +1,24 @@
+{
+    "DESIGN_NAME": "swap_fc3_top",
+    "VERILOG_FILES": [
+        "dir::../../swap_fc3.v",
+        "dir::../../swap_fc3_top.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_NET": "clk",
+    "CLOCK_PERIOD": 100.0,
+    "PNR_SDC_FILE": "dir::constraints.sdc",
+    "SIGNOFF_SDC_FILE": "dir::constraints.sdc",
+    "FP_SIZING": "absolute",
+    "DIE_AREA": "0 0 1200 1200",
+    "PL_TARGET_DENSITY_PCT": 80,
+    "RT_MAX_LAYER": "met5",
+    "FP_PDN_MULTILAYER": true,
+    "GRT_ALLOW_CONGESTION": true,
+    "RUN_ANTENNA_REPAIR": true,
+    "GRT_OVERFLOW_ITERS": 100,
+    "MAX_FANOUT_CONSTRAINT": 8,
+    "PL_RESIZER_HOLD_MAX_BUFFER_PERCENT": 80,
+    "PL_RESIZER_SETUP_MAX_BUFFER_PERCENT": 80,
+    "SYNTH_STRATEGY": "AREA 0"
+}

@@ -1,0 +1,3 @@
+read_verilog swap_fc3_baseline.v
+synth -top swap_fc3_baseline -flatten
+stat
